@@ -1,0 +1,228 @@
+{
+  "version": "3.0.4",
+  "source_pdf": "docs/PharmaSpectra_base_v6_verifie.pdf",
+  "structures_total": 20,
+  "missing_images": 0,
+  "items": [
+    {
+      "molecule_id": "paracetamol",
+      "name": "Paracétamol",
+      "pdf_page": 6,
+      "image": "assets/pdf-reference/structures/paracetamol_structure.jpg",
+      "width_px": 1470,
+      "height_px": 634,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "aspirine",
+      "name": "Aspirine",
+      "pdf_page": 3,
+      "image": "assets/pdf-reference/structures/aspirin_structure.jpg",
+      "width_px": 876,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "ibuprofene",
+      "name": "Ibuprofène",
+      "pdf_page": 9,
+      "image": "assets/pdf-reference/structures/ibuprofen_structure.jpg",
+      "width_px": 1206,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "naproxene",
+      "name": "Naproxène",
+      "pdf_page": 12,
+      "image": "assets/pdf-reference/structures/naproxene_structure.jpg",
+      "width_px": 1485,
+      "height_px": 559,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "diclofenac",
+      "name": "Diclofénac",
+      "pdf_page": 15,
+      "image": "assets/pdf-reference/structures/diclofenac_structure.jpg",
+      "width_px": 864,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "ketoprofen",
+      "name": "Kétoprofène",
+      "pdf_page": 18,
+      "image": "assets/pdf-reference/structures/ketoprofen_structure.jpg",
+      "width_px": 591,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "amoxicilline",
+      "name": "Amoxicilline",
+      "pdf_page": 21,
+      "image": "assets/pdf-reference/structures/amoxicilline_structure.jpg",
+      "width_px": 790,
+      "height_px": 666,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "ampicilline",
+      "name": "Ampicilline",
+      "pdf_page": 24,
+      "image": "assets/pdf-reference/structures/ampicilline_structure.jpg",
+      "width_px": 936,
+      "height_px": 666,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "ciprofloxacine",
+      "name": "Ciprofloxacine",
+      "pdf_page": 27,
+      "image": "assets/pdf-reference/structures/ciprofloxacine_structure.jpg",
+      "width_px": 1134,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "metronidazole",
+      "name": "Métronidazole",
+      "pdf_page": 30,
+      "image": "assets/pdf-reference/structures/metronidazole_structure.jpg",
+      "width_px": 931,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "cafeine",
+      "name": "Caféine",
+      "pdf_page": 33,
+      "image": "assets/pdf-reference/structures/cafeine_structure.jpg",
+      "width_px": 703,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "lidocaine",
+      "name": "Lidocaïne",
+      "pdf_page": 36,
+      "image": "assets/pdf-reference/structures/lidocaine_structure.jpg",
+      "width_px": 1479,
+      "height_px": 624,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "propranolol",
+      "name": "Propranolol",
+      "pdf_page": 39,
+      "image": "assets/pdf-reference/structures/propranolol_structure.jpg",
+      "width_px": 418,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "metformine",
+      "name": "Metformine",
+      "pdf_page": 42,
+      "image": "assets/pdf-reference/structures/metformine_structure.jpg",
+      "width_px": 1227,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "omeprazole",
+      "name": "Oméprazole",
+      "pdf_page": 45,
+      "image": "assets/pdf-reference/structures/omeprazole_structure.jpg",
+      "width_px": 1486,
+      "height_px": 534,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "fluoxetine",
+      "name": "Fluoxétine",
+      "pdf_page": 48,
+      "image": "assets/pdf-reference/structures/fluoxetine_structure.jpg",
+      "width_px": 1475,
+      "height_px": 644,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "diazepam",
+      "name": "Diazépam",
+      "pdf_page": 51,
+      "image": "assets/pdf-reference/structures/diazepam_structure.jpg",
+      "width_px": 790,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "loratadine",
+      "name": "Loratadine",
+      "pdf_page": 54,
+      "image": "assets/pdf-reference/structures/loratadine_structure.jpg",
+      "width_px": 1052,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "hydrochlorothiazide",
+      "name": "Hydrochlorothiazide",
+      "pdf_page": 57,
+      "image": "assets/pdf-reference/structures/hydrochlorothiazide_structure.jpg",
+      "width_px": 1207,
+      "height_px": 665,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    },
+    {
+      "molecule_id": "simvastatine",
+      "name": "Simvastatine",
+      "pdf_page": 60,
+      "image": "assets/pdf-reference/structures/simvastatine_structure.jpg",
+      "width_px": 963,
+      "height_px": 666,
+      "format": "JPEG",
+      "verified_file_exists": true,
+      "crop_source": "PDF page area between Structure heading and UV heading"
+    }
+  ]
+}

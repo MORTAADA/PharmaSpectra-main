@@ -1,0 +1,1820 @@
+{
+  "dataset_name": "PharmaSpectra — Base structurale et spectroscopique locale",
+  "dataset_version": "3.0.4-structures-individually-cropped-2026-12-29",
+  "source_document": "PharmaSpectra_base_v6_verifie.pdf",
+  "notice": "Les 17 fiches ajoutées proviennent exclusivement du PDF PharmaSpectra_base_v6_verifie.pdf. Les spectres sont simulés selon les avertissements du document. Les pages du PDF sont conservées en images locales; aucune valeur brute ni attribution supplémentaire n’a été inventée. Les 3 fiches initiales sont conservées.",
+  "molecules": [
+    {
+      "id": "paracetamol",
+      "name": "Paracétamol",
+      "synonyms": [],
+      "category": "Antalgique",
+      "formula": "C8H9NO2",
+      "molar_mass_g_mol": 151.1626,
+      "cas_number": "103-90-2",
+      "iupac_name": "N-(4-hydroxyphenyl)acetamide",
+      "description": "Fiche locale extraite du PDF fourni : structure chimique et spectres de référence disponibles selon le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 2. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Absorbance",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/paracetamol_uv.jpg",
+          "source_page": 2,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 2. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Transmittance (%)",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/paracetamol_ir.jpg",
+          "source_page": 2,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 3. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Intensité (u.a.)",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/paracetamol_nmr1h.jpg",
+          "source_page": 3,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/paracetamol_structure.jpg",
+      "data_origin": "Base de Données Spectroscopique et Structurale.pdf"
+    },
+    {
+      "id": "aspirine",
+      "name": "Aspirine",
+      "synonyms": [],
+      "category": "Acide acétylsalicylique",
+      "formula": "C9H8O4",
+      "molar_mass_g_mol": 180.16,
+      "cas_number": "50-78-2",
+      "iupac_name": "2-acetoxybenzoic acid",
+      "description": "Fiche locale extraite du PDF fourni : structure chimique et spectres de référence disponibles selon le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 4. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Absorbance",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/aspirin_uv.jpg",
+          "source_page": 4,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 4. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Transmittance (%)",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/aspirin_ir.jpg",
+          "source_page": 4,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 5. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Intensité (u.a.)",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/aspirin_nmr1h.jpg",
+          "source_page": 5,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 5. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Intensité (u.a.)",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/aspirin_nmr13c.jpg",
+          "source_page": 5,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/aspirin_structure.jpg",
+      "data_origin": "Base de Données Spectroscopique et Structurale.pdf"
+    },
+    {
+      "id": "ibuprofene",
+      "name": "Ibuprofène",
+      "synonyms": [],
+      "category": "Anti-inflammatoire non stéroïdien",
+      "formula": "C13H18O2",
+      "molar_mass_g_mol": 206.28,
+      "cas_number": "15687-27-1",
+      "iupac_name": "2-[4-(2-methylpropyl)phenyl]propanoic acid",
+      "description": "Fiche locale extraite du PDF fourni : structure chimique et spectres de référence disponibles selon le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 6. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Absorbance",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/ibuprofen_uv.jpg",
+          "source_page": 6,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 7. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Transmittance (%)",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/ibuprofen_ir.jpg",
+          "source_page": 7,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 7. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Intensité (u.a.)",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/ibuprofen_nmr1h.jpg",
+          "source_page": 7,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PDF fourni — Base de Données Spectroscopique et Structurale",
+          "source_url": null,
+          "citation": "Figure du document fourni, page 8. Image de référence intégrée localement; les points numériques bruts ne sont pas fournis par le PDF.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Intensité (u.a.)",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/ibuprofen_nmr13c.jpg",
+          "source_page": 8,
+          "image_note": "Reproduction locale de la figure du PDF fourni. Ce visuel ne constitue pas une série de données numériques exploitable."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/ibuprofen_structure.jpg",
+      "data_origin": "Base de Données Spectroscopique et Structurale.pdf"
+    },
+    {
+      "id": "naproxene",
+      "name": "Naproxène",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C14H14O3",
+      "molar_mass_g_mol": 230.26,
+      "cas_number": null,
+      "iupac_name": "(2S)-2-(6-methoxynaphthalen-2-yl)propanoic acid",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 12. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 231.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 262.0,
+                "relative_intensity": 0.09
+              },
+              {
+                "wavelength_nm": 272.0,
+                "relative_intensity": 0.09
+              },
+              {
+                "wavelength_nm": 317.0,
+                "relative_intensity": 0.03
+              },
+              {
+                "wavelength_nm": 331.0,
+                "relative_intensity": 0.04
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/naproxene/uv.jpg",
+          "source_page": 12,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n4. Naproxène (C14H14O3)\nNom IUPAC\n(2S)-2-(6-methoxynaphthalen-2-yl)propanoic acid\nMasse molaire\n230.26 g/mol\nStructure (stéréochimie indiquée par les liaisons en coin et les descripteurs R/S ; voir le nom\nIUPAC)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 231 (1.00) ; 262 (0.09) ; 272 (0.09) ; 317 (0.03) ; 331 (0.04)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3000\nO-H acide (large)\n1265\nC-O éther arom.\n2975\nC-H\n1230\nC-O\n1728\nC=O acide\n1030\nO-CH3\n1604\nC=C arom.\n855\nC-H arom.\n1505\nC=C arom.\nPage 12\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 12. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/naproxene/ir.jpg",
+          "source_page": 12,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n4. Naproxène (C14H14O3)\nNom IUPAC\n(2S)-2-(6-methoxynaphthalen-2-yl)propanoic acid\nMasse molaire\n230.26 g/mol\nStructure (stéréochimie indiquée par les liaisons en coin et les descripteurs R/S ; voir le nom\nIUPAC)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 231 (1.00) ; 262 (0.09) ; 272 (0.09) ; 317 (0.03) ; 331 (0.04)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3000\nO-H acide (large)\n1265\nC-O éther arom.\n2975\nC-H\n1230\nC-O\n1728\nC=O acide\n1030\nO-CH3\n1604\nC=C arom.\n855\nC-H arom.\n1505\nC=C arom.\nPage 12\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 13. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/naproxene/nmr_1h.jpg",
+          "source_page": 13,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nNaproxène — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n11.00\ns large\n1\nCOOH\n7.70\nm\n3\nH1,H4,H8\n7.40\ndd\n1\nH3\n7.13\ndd\n1\nH7\n7.11\nd\n1\nH5\n3.91\ns\n3\nOCH3\n3.87\nq\n1\nCH\n1.59\nd\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n180.6\n1\nCOOH\n126.2\n1\nCH\n157.7\n1\nC6-O\n126.1\n1\nCH\n134.9\n1\nC arom.\n119.0\n1\nCH\n133.8\n1\nC arom.\n105.6\n1\nC5-H\n129.3\n1\nCH\n55.3\n1\nOCH3\n128.9\n1\nC arom.\n45.3\n1\nCH\n127.2\n1\nCH\n18.1\n1\nCH3\nPage 13\nMultiplets détaillés : page suivante (p. 14)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 13. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/naproxene/nmr_13c.jpg",
+          "source_page": 13,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nNaproxène — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n11.00\ns large\n1\nCOOH\n7.70\nm\n3\nH1,H4,H8\n7.40\ndd\n1\nH3\n7.13\ndd\n1\nH7\n7.11\nd\n1\nH5\n3.91\ns\n3\nOCH3\n3.87\nq\n1\nCH\n1.59\nd\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n180.6\n1\nCOOH\n126.2\n1\nCH\n157.7\n1\nC6-O\n126.1\n1\nCH\n134.9\n1\nC arom.\n119.0\n1\nCH\n133.8\n1\nC arom.\n105.6\n1\nC5-H\n129.3\n1\nCH\n55.3\n1\nOCH3\n128.9\n1\nC arom.\n45.3\n1\nCH\n127.2\n1\nCH\n18.1\n1\nCH3\nPage 13\nMultiplets détaillés : page suivante (p. 14)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/naproxene_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 12
+    },
+    {
+      "id": "diclofenac",
+      "name": "Diclofénac",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C14H11Cl2NO2",
+      "molar_mass_g_mol": 296.15,
+      "cas_number": null,
+      "iupac_name": "2-[2-(2,6-dichloroanilino)phenyl]acetic acid",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 15. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 211.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 282.0,
+                "relative_intensity": 0.3
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/diclofenac/uv.jpg",
+          "source_page": 15,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n5. Diclofénac (C14H11Cl2NO2)\nNom IUPAC\n2-[2-(2,6-dichloroanilino)phenyl]acetic acid\nMasse molaire\n296.15 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 211 (1.00) ; 282 (0.30)\nIR — simulé, KBr (acide libre)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3322\nN-H\n1505\nC=C\n3000\nO-H acide\n1453\nCH2 / C=C\n1693\nC=O acide\n1255\nC-O\n1587\nC=C arom.\n767\nC-Cl\n1575\nC=C / N-H\n747\nC-H ortho\nPage 15\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 15. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr (acide libre)"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/diclofenac/ir.jpg",
+          "source_page": 15,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n5. Diclofénac (C14H11Cl2NO2)\nNom IUPAC\n2-[2-(2,6-dichloroanilino)phenyl]acetic acid\nMasse molaire\n296.15 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 211 (1.00) ; 282 (0.30)\nIR — simulé, KBr (acide libre)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3322\nN-H\n1505\nC=C\n3000\nO-H acide\n1453\nCH2 / C=C\n1693\nC=O acide\n1255\nC-O\n1587\nC=C arom.\n767\nC-Cl\n1575\nC=C / N-H\n747\nC-H ortho\nPage 15\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 16. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/diclofenac/nmr_1h.jpg",
+          "source_page": 16,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nDiclofénac — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n12.70\ns large\n1\nCOOH\n7.52\nd\n2\nH3'/H5'\n7.20\nt\n1\nH4'\n7.16\ndd\n1\nH arom.\n7.13\ns large\n1\nNH\n7.05\ntd\n1\nH arom.\n6.85\ntd\n1\nH arom.\n6.28\nd\n1\nH arom.\n3.68\ns\n2\nCH2\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n173.6\n1\nCOOH\n127.5\n1\nCH\n143.0\n1\nC-N\n125.1\n1\nCH 4'\n137.2\n1\nC1'\n123.9\n1\nC-CH2\n130.8\n1\nCH\n120.7\n1\nCH\n129.9\n2\nC-Cl\n116.0\n1\nCH\n129.1\n2\nCH 3'/5'\n37.8\n1\nCH2\nPage 16\nMultiplets détaillés : page suivante (p. 17)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 16. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/diclofenac/nmr_13c.jpg",
+          "source_page": 16,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nDiclofénac — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n12.70\ns large\n1\nCOOH\n7.52\nd\n2\nH3'/H5'\n7.20\nt\n1\nH4'\n7.16\ndd\n1\nH arom.\n7.13\ns large\n1\nNH\n7.05\ntd\n1\nH arom.\n6.85\ntd\n1\nH arom.\n6.28\nd\n1\nH arom.\n3.68\ns\n2\nCH2\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n173.6\n1\nCOOH\n127.5\n1\nCH\n143.0\n1\nC-N\n125.1\n1\nCH 4'\n137.2\n1\nC1'\n123.9\n1\nC-CH2\n130.8\n1\nCH\n120.7\n1\nCH\n129.9\n2\nC-Cl\n116.0\n1\nCH\n129.1\n2\nCH 3'/5'\n37.8\n1\nCH2\nPage 16\nMultiplets détaillés : page suivante (p. 17)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/diclofenac_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 15
+    },
+    {
+      "id": "ketoprofen",
+      "name": "Kétoprofène",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C16H14O3",
+      "molar_mass_g_mol": 254.28,
+      "cas_number": null,
+      "iupac_name": "2-(3-benzoylphenyl)propanoic acid",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 18. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 255.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 330.0,
+                "relative_intensity": 0.02
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ketoprofen/uv.jpg",
+          "source_page": 18,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n6. Kétoprofène (C16H14O3)\nNom IUPAC\n2-(3-benzoylphenyl)propanoic acid\nMasse molaire\n254.28 g/mol\nStructure (centre stéréogène non défini : produit racémique)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 255 (1.00) ; 330 (0.02)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3000\nO-H acide (large)\n1446\nCH3 / C=C\n2980\nC-H\n1285\nC-C(=O)\n1697\nC=O acide\n1230\nC-O\n1655\nC=O cétone\n717\nC-H mono-subst.\n1598\nC=C arom.\n704\ncycle\nPage 18\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 18. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ketoprofen/ir.jpg",
+          "source_page": 18,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n6. Kétoprofène (C16H14O3)\nNom IUPAC\n2-(3-benzoylphenyl)propanoic acid\nMasse molaire\n254.28 g/mol\nStructure (centre stéréogène non défini : produit racémique)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 255 (1.00) ; 330 (0.02)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3000\nO-H acide (large)\n1446\nCH3 / C=C\n2980\nC-H\n1285\nC-C(=O)\n1697\nC=O acide\n1230\nC-O\n1655\nC=O cétone\n717\nC-H mono-subst.\n1598\nC=C arom.\n704\ncycle\nPage 18\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 19. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ketoprofen/nmr_1h.jpg",
+          "source_page": 19,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nKétoprofène — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n11.00\ns large\n1\nCOOH\n7.82\nm\n3\nH2 + 2 H ortho Ph\n7.70\ndt\n1\nH arom.\n7.59\nm\n2\nH para Ph + H arom.\n7.47\nm\n3\n2 H méta Ph + H arom.\n3.83\nq\n1\nCH\n1.56\nd\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n196.7\n1\nC=O cétone\n130.1\n2\nCH ortho\n180.0\n1\nCOOH\n129.3\n1\nCH\n140.2\n1\nC arom.\n129.1\n1\nCH\n138.0\n1\nC arom.\n128.7\n1\nCH\n137.5\n1\nC arom.\n128.4\n2\nCH méta\n132.6\n1\nCH para\n45.3\n1\nCH\n131.6\n1\nCH\n18.2\n1\nCH3\nPage 19\nMultiplets détaillés : page suivante (p. 20)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 19. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ketoprofen/nmr_13c.jpg",
+          "source_page": 19,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nKétoprofène — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n11.00\ns large\n1\nCOOH\n7.82\nm\n3\nH2 + 2 H ortho Ph\n7.70\ndt\n1\nH arom.\n7.59\nm\n2\nH para Ph + H arom.\n7.47\nm\n3\n2 H méta Ph + H arom.\n3.83\nq\n1\nCH\n1.56\nd\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n196.7\n1\nC=O cétone\n130.1\n2\nCH ortho\n180.0\n1\nCOOH\n129.3\n1\nCH\n140.2\n1\nC arom.\n129.1\n1\nCH\n138.0\n1\nC arom.\n128.7\n1\nCH\n137.5\n1\nC arom.\n128.4\n2\nCH méta\n132.6\n1\nCH para\n45.3\n1\nCH\n131.6\n1\nCH\n18.2\n1\nCH3\nPage 19\nMultiplets détaillés : page suivante (p. 20)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/ketoprofen_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 18
+    },
+    {
+      "id": "amoxicilline",
+      "name": "Amoxicilline",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C16H19N3O5S",
+      "molar_mass_g_mol": 365.4,
+      "cas_number": null,
+      "iupac_name": "(2S,5R,6R)-6-[[(2R)-2-amino-2-(4-hydroxyphenyl)acetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]h eptane-2-carboxylic acid",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 21. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "eau",
+            "published_peaks": [
+              {
+                "wavelength_nm": 228.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 272.0,
+                "relative_intensity": 0.14
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/amoxicilline/uv.jpg",
+          "source_page": 21,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n7. Amoxicilline (C16H19N3O5S)\nNom IUPAC\n(2S,5R,6R)-6-[[(2R)-2-amino-2-(4-hydroxyphenyl)acetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]h\neptane-2-carboxylic acid\nMasse molaire\n365.4 g/mol\nStructure (stéréochimie indiquée par les liaisons en coin et les descripteurs R/S ; voir le nom\nIUPAC)\nUV — simulé, solvant : eau\nλ (nm), intensité relative : 228 (1.00) ; 272 (0.14)\nIR — simulé, KBr (trihydrate)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3460\nO-H eau\n1520\namide II\n3160\nN-H / O-H\n1396\nCOO− sym.\n1776\nC=O bêta-lactame\n1248\nC-O phénol\n1687\nC=O amide I\n845\nC-H para\n1583\nCOO−\nPage 21\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 21. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr (trihydrate)"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/amoxicilline/ir.jpg",
+          "source_page": 21,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n7. Amoxicilline (C16H19N3O5S)\nNom IUPAC\n(2S,5R,6R)-6-[[(2R)-2-amino-2-(4-hydroxyphenyl)acetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]h\neptane-2-carboxylic acid\nMasse molaire\n365.4 g/mol\nStructure (stéréochimie indiquée par les liaisons en coin et les descripteurs R/S ; voir le nom\nIUPAC)\nUV — simulé, solvant : eau\nλ (nm), intensité relative : 228 (1.00) ; 272 (0.14)\nIR — simulé, KBr (trihydrate)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3460\nO-H eau\n1520\namide II\n3160\nN-H / O-H\n1396\nCOO− sym.\n1776\nC=O bêta-lactame\n1248\nC-O phénol\n1687\nC=O amide I\n845\nC-H para\n1583\nCOO−\nPage 21\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 22. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/amoxicilline/nmr_1h.jpg",
+          "source_page": 22,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nAmoxicilline — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.38\nd\n2\nAr ortho CH\n6.96\nd\n2\nAr ortho OH\n5.52\nd\n1\nH6\n5.47\nd\n1\nH5\n5.10\ns\n1\nCH-NH3\n+\n4.22\ns\n1\nH2\n1.48\ns\n3\nCH3\n1.45\ns\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n174.3\n1\nCOO−\n73.6\n1\nC2\n173.9\n1\nC=O lactame\n66.9\n1\nC5\n170.0\n1\nC=O amide\n65.0\n1\nC3\n158.0\n1\nC-OH\n58.3\n1\nC6\n130.3\n2\nCH arom.\n57.0\n1\nCH-N\n123.8\n1\nC arom.\n30.6\n1\nCH3\n116.8\n2\nCH arom.\n27.0\n1\nCH3\nNote : NH, NH3\n+ et OH non observés dans D2O (échange).\nPage 22\nMultiplets détaillés : page suivante (p. 23)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 22. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/amoxicilline/nmr_13c.jpg",
+          "source_page": 22,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nAmoxicilline — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.38\nd\n2\nAr ortho CH\n6.96\nd\n2\nAr ortho OH\n5.52\nd\n1\nH6\n5.47\nd\n1\nH5\n5.10\ns\n1\nCH-NH3\n+\n4.22\ns\n1\nH2\n1.48\ns\n3\nCH3\n1.45\ns\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n174.3\n1\nCOO−\n73.6\n1\nC2\n173.9\n1\nC=O lactame\n66.9\n1\nC5\n170.0\n1\nC=O amide\n65.0\n1\nC3\n158.0\n1\nC-OH\n58.3\n1\nC6\n130.3\n2\nCH arom.\n57.0\n1\nCH-N\n123.8\n1\nC arom.\n30.6\n1\nCH3\n116.8\n2\nCH arom.\n27.0\n1\nCH3\nNote : NH, NH3\n+ et OH non observés dans D2O (échange).\nPage 22\nMultiplets détaillés : page suivante (p. 23)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/amoxicilline_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 21
+    },
+    {
+      "id": "ampicilline",
+      "name": "Ampicilline",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C16H19N3O4S",
+      "molar_mass_g_mol": 349.4,
+      "cas_number": null,
+      "iupac_name": "(2S,5R,6R)-6-[[(2R)-2-amino-2-phenylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-c arboxylic acid",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 24. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "eau",
+            "published_peaks": [
+              {
+                "wavelength_nm": 205.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 257.0,
+                "relative_intensity": 0.25
+              },
+              {
+                "wavelength_nm": 262.0,
+                "relative_intensity": 0.28
+              },
+              {
+                "wavelength_nm": 268.0,
+                "relative_intensity": 0.2
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ampicilline/uv.jpg",
+          "source_page": 24,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n8. Ampicilline (C16H19N3O4S)\nNom IUPAC\n(2S,5R,6R)-6-[[(2R)-2-amino-2-phenylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-c\narboxylic acid\nMasse molaire\n349.4 g/mol\nStructure (stéréochimie indiquée par les liaisons en coin et les descripteurs R/S ; voir le nom\nIUPAC)\nUV — simulé, solvant : eau\nλ (nm), intensité relative : 205 (1.00) ; 257 (0.25) ; 262 (0.28) ; 268 (0.20)\nIR — simulé, KBr (trihydrate)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3450\nO-H eau\n1520\namide II\n3030\nN-H3+\n1400\nCOO− sym.\n1775\nC=O bêta-lactame\n1310\nC-N\n1693\nC=O amide I\n699\nmono-subst.\n1605\nCOO−\nPage 24\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 24. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr (trihydrate)"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ampicilline/ir.jpg",
+          "source_page": 24,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n8. Ampicilline (C16H19N3O4S)\nNom IUPAC\n(2S,5R,6R)-6-[[(2R)-2-amino-2-phenylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-c\narboxylic acid\nMasse molaire\n349.4 g/mol\nStructure (stéréochimie indiquée par les liaisons en coin et les descripteurs R/S ; voir le nom\nIUPAC)\nUV — simulé, solvant : eau\nλ (nm), intensité relative : 205 (1.00) ; 257 (0.25) ; 262 (0.28) ; 268 (0.20)\nIR — simulé, KBr (trihydrate)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3450\nO-H eau\n1520\namide II\n3030\nN-H3+\n1400\nCOO− sym.\n1775\nC=O bêta-lactame\n1310\nC-N\n1693\nC=O amide I\n699\nmono-subst.\n1605\nCOO−\nPage 24\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 25. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ampicilline/nmr_1h.jpg",
+          "source_page": 25,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nAmpicilline — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.50\nm\n5\nPh\n5.52\nd\n1\nH6\n5.48\nd\n1\nH5\n5.18\ns\n1\nCH-NH3\n+\n4.22\ns\n1\nH2\n1.48\ns\n3\nCH3\n1.43\ns\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n174.4\n1\nCOO−\n73.6\n1\nC2\n173.9\n1\nC=O lactame\n67.0\n1\nC5\n169.8\n1\nC=O amide\n65.0\n1\nC3\n133.0\n1\nC ipso\n58.4\n1\nC6\n131.3\n1\nCH para\n57.6\n1\nCH-N\n130.5\n2\nCH\n30.7\n1\nCH3\n129.2\n2\nCH\n27.1\n1\nCH3\nNote : NH et NH3\n+ non observés dans D2O (échange).\nPage 25\nMultiplets détaillés : page suivante (p. 26)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 25. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ampicilline/nmr_13c.jpg",
+          "source_page": 25,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nAmpicilline — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.50\nm\n5\nPh\n5.52\nd\n1\nH6\n5.48\nd\n1\nH5\n5.18\ns\n1\nCH-NH3\n+\n4.22\ns\n1\nH2\n1.48\ns\n3\nCH3\n1.43\ns\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n174.4\n1\nCOO−\n73.6\n1\nC2\n173.9\n1\nC=O lactame\n67.0\n1\nC5\n169.8\n1\nC=O amide\n65.0\n1\nC3\n133.0\n1\nC ipso\n58.4\n1\nC6\n131.3\n1\nCH para\n57.6\n1\nCH-N\n130.5\n2\nCH\n30.7\n1\nCH3\n129.2\n2\nCH\n27.1\n1\nCH3\nNote : NH et NH3\n+ non observés dans D2O (échange).\nPage 25\nMultiplets détaillés : page suivante (p. 26)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/ampicilline_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 24
+    },
+    {
+      "id": "ciprofloxacine",
+      "name": "Ciprofloxacine",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C17H18FN3O3",
+      "molar_mass_g_mol": 331.34,
+      "cas_number": null,
+      "iupac_name": "1-cyclopropyl-6-fluoro-4-oxo-7-(piperazin-1-yl)-1,4-dihydroquinoline-3-carboxylic acid",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 27. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "HCl 0,1 M",
+            "published_peaks": [
+              {
+                "wavelength_nm": 277.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 316.0,
+                "relative_intensity": 0.3
+              },
+              {
+                "wavelength_nm": 328.0,
+                "relative_intensity": 0.28
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ciprofloxacine/uv.jpg",
+          "source_page": 27,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n9. Ciprofloxacine (C17H18FN3O3)\nNom IUPAC\n1-cyclopropyl-6-fluoro-4-oxo-7-(piperazin-1-yl)-1,4-dihydroquinoline-3-carboxylic acid\nMasse molaire\n331.34 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : HCl 0,1 M\nλ (nm), intensité relative : 277 (1.00) ; 316 (0.30) ; 328 (0.28)\nIR — simulé, KBr\nν (cm-1)\nAttribution\n3375\nN-H\n3040\nC-H arom.\n1707\nC=O acide\n1624\nC=O quinolone\n1495\nC=C\n1450\nCH2\n1272\nC-O / C-N\n1045\nC-F\nPage 27\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 27. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ciprofloxacine/ir.jpg",
+          "source_page": 27,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n9. Ciprofloxacine (C17H18FN3O3)\nNom IUPAC\n1-cyclopropyl-6-fluoro-4-oxo-7-(piperazin-1-yl)-1,4-dihydroquinoline-3-carboxylic acid\nMasse molaire\n331.34 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : HCl 0,1 M\nλ (nm), intensité relative : 277 (1.00) ; 316 (0.30) ; 328 (0.28)\nIR — simulé, KBr\nν (cm-1)\nAttribution\n3375\nN-H\n3040\nC-H arom.\n1707\nC=O acide\n1624\nC=O quinolone\n1495\nC=C\n1450\nCH2\n1272\nC-O / C-N\n1045\nC-F\nPage 27\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 28. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ciprofloxacine/nmr_1h.jpg",
+          "source_page": 28,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nCiprofloxacine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n15.20\ns large\n1\nCOOH\n8.66\ns\n1\nH2\n7.91\nd\n1\nH5 (JH-F = 13 Hz)\n7.57\nd\n1\nH8 (JH-F = 7 Hz)\n3.83\nm\n1\nCH cyclopropyle\n3.30\nt\n4\n2 CH2 pip.\n2.91\nt\n4\n2 CH2 pip.\n1.32\nm\n2\nCH2 cyclopr.\n1.18\nm\n2\nCH2 cyclopr.\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n176.3\n1\nC4=O\n110.9\n1\nC5 (d)\n166.0\n1\nCOOH\n106.7\n1\nC3\n153.0\n1\nC6 (d, JC-F ~250 Hz)\n106.3\n1\nC8\n148.0\n1\nC2\n50.3\n2\nCH2 pip.\n145.4\n1\nC7\n45.4\n2\nCH2 pip.\n139.2\n1\nC8a\n35.8\n1\nCH cyclopr.\n118.6\n1\nC4a\n7.6\n2\n2 CH2\nNote : NH de la pipérazine large, souvent non visible.\nPage 28\nMultiplets détaillés : page suivante (p. 29)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 28. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/ciprofloxacine/nmr_13c.jpg",
+          "source_page": 28,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nCiprofloxacine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n15.20\ns large\n1\nCOOH\n8.66\ns\n1\nH2\n7.91\nd\n1\nH5 (JH-F = 13 Hz)\n7.57\nd\n1\nH8 (JH-F = 7 Hz)\n3.83\nm\n1\nCH cyclopropyle\n3.30\nt\n4\n2 CH2 pip.\n2.91\nt\n4\n2 CH2 pip.\n1.32\nm\n2\nCH2 cyclopr.\n1.18\nm\n2\nCH2 cyclopr.\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n176.3\n1\nC4=O\n110.9\n1\nC5 (d)\n166.0\n1\nCOOH\n106.7\n1\nC3\n153.0\n1\nC6 (d, JC-F ~250 Hz)\n106.3\n1\nC8\n148.0\n1\nC2\n50.3\n2\nCH2 pip.\n145.4\n1\nC7\n45.4\n2\nCH2 pip.\n139.2\n1\nC8a\n35.8\n1\nCH cyclopr.\n118.6\n1\nC4a\n7.6\n2\n2 CH2\nNote : NH de la pipérazine large, souvent non visible.\nPage 28\nMultiplets détaillés : page suivante (p. 29)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/ciprofloxacine_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 27
+    },
+    {
+      "id": "metronidazole",
+      "name": "Métronidazole",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C6H9N3O3",
+      "molar_mass_g_mol": 171.16,
+      "cas_number": null,
+      "iupac_name": "2-(2-methyl-5-nitroimidazol-1-yl)ethanol",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 30. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 228.0,
+                "relative_intensity": 0.22
+              },
+              {
+                "wavelength_nm": 310.0,
+                "relative_intensity": 1.0
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/metronidazole/uv.jpg",
+          "source_page": 30,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n10. Métronidazole (C6H9N3O3)\nNom IUPAC\n2-(2-methyl-5-nitroimidazol-1-yl)ethanol\nMasse molaire\n171.16 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 228 (0.22) ; 310 (1.00)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3220\nO-H\n1368\nNO2 sym.\n3100\nC-H imidazole\n1265\nC-N\n1535\nNO2 asym.\n1074\nC-O alcool\n1486\nC=N\n826\nC-NO2\n1427\nCH2/CH3\nPage 30\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 30. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/metronidazole/ir.jpg",
+          "source_page": 30,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n10. Métronidazole (C6H9N3O3)\nNom IUPAC\n2-(2-methyl-5-nitroimidazol-1-yl)ethanol\nMasse molaire\n171.16 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 228 (0.22) ; 310 (1.00)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3220\nO-H\n1368\nNO2 sym.\n3100\nC-H imidazole\n1265\nC-N\n1535\nNO2 asym.\n1074\nC-O alcool\n1486\nC=N\n826\nC-NO2\n1427\nCH2/CH3\nPage 30\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 31. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/metronidazole/nmr_1h.jpg",
+          "source_page": 31,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nMétronidazole — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.03\ns\n1\nH4\n5.04\nt\n1\nOH\n4.36\nt\n2\nCH2-N\n3.70\nq\n2\nCH2-O\n2.46\ns\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n151.8\n1\nC2\n138.5\n1\nC5-NO2\n133.2\n1\nC4-H\n59.6\n1\nCH2-O\n48.1\n1\nCH2-N\n14.2\n1\nCH3\nPage 31\nMultiplets détaillés : page suivante (p. 32)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 31. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/metronidazole/nmr_13c.jpg",
+          "source_page": 31,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nMétronidazole — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.03\ns\n1\nH4\n5.04\nt\n1\nOH\n4.36\nt\n2\nCH2-N\n3.70\nq\n2\nCH2-O\n2.46\ns\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n151.8\n1\nC2\n138.5\n1\nC5-NO2\n133.2\n1\nC4-H\n59.6\n1\nCH2-O\n48.1\n1\nCH2-N\n14.2\n1\nCH3\nPage 31\nMultiplets détaillés : page suivante (p. 32)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/metronidazole_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 30
+    },
+    {
+      "id": "cafeine",
+      "name": "Caféine",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C8H10N4O2",
+      "molar_mass_g_mol": 194.19,
+      "cas_number": null,
+      "iupac_name": "1,3,7-trimethyl-3,7-dihydro-1H-purine-2,6-dione",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 33. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "eau",
+            "published_peaks": [
+              {
+                "wavelength_nm": 205.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 273.0,
+                "relative_intensity": 0.4
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/cafeine/uv.jpg",
+          "source_page": 33,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n11. Caféine (C8H10N4O2)\nNom IUPAC\n1,3,7-trimethyl-3,7-dihydro-1H-purine-2,6-dione\nMasse molaire\n194.19 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : eau\nλ (nm), intensité relative : 205 (1.00) ; 273 (0.40)\nIR — simulé, KBr\nν (cm-1)\nAttribution\n3110\nC-H imidazole\n2955\nC-H méthyle\n1700\nC=O\n1660\nC=O\n1550\nC=N / C=C\n1485\nC-H\n1240\nC-N\n745\ncycle\nPage 33\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 33. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/cafeine/ir.jpg",
+          "source_page": 33,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n11. Caféine (C8H10N4O2)\nNom IUPAC\n1,3,7-trimethyl-3,7-dihydro-1H-purine-2,6-dione\nMasse molaire\n194.19 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : eau\nλ (nm), intensité relative : 205 (1.00) ; 273 (0.40)\nIR — simulé, KBr\nν (cm-1)\nAttribution\n3110\nC-H imidazole\n2955\nC-H méthyle\n1700\nC=O\n1660\nC=O\n1550\nC=N / C=C\n1485\nC-H\n1240\nC-N\n745\ncycle\nPage 33\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 34. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/cafeine/nmr_1h.jpg",
+          "source_page": 34,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nCaféine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.51\ns\n1\nH8\n3.99\ns\n3\nN7-CH3\n3.58\ns\n3\nN3-CH3\n3.40\ns\n3\nN1-CH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n155.4\n1\nC6=O\n151.7\n1\nC2=O\n148.7\n1\nC4\n141.5\n1\nC8\n107.6\n1\nC5\n33.6\n1\nN7-CH3\n29.7\n1\nN3-CH3\n27.9\n1\nN1-CH3\nPage 34\nMultiplets détaillés : page suivante (p. 35)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 34. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/cafeine/nmr_13c.jpg",
+          "source_page": 34,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nCaféine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.51\ns\n1\nH8\n3.99\ns\n3\nN7-CH3\n3.58\ns\n3\nN3-CH3\n3.40\ns\n3\nN1-CH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n155.4\n1\nC6=O\n151.7\n1\nC2=O\n148.7\n1\nC4\n141.5\n1\nC8\n107.6\n1\nC5\n33.6\n1\nN7-CH3\n29.7\n1\nN3-CH3\n27.9\n1\nN1-CH3\nPage 34\nMultiplets détaillés : page suivante (p. 35)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/cafeine_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 33
+    },
+    {
+      "id": "lidocaine",
+      "name": "Lidocaïne",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C14H22N2O",
+      "molar_mass_g_mol": 234.34,
+      "cas_number": null,
+      "iupac_name": "2-(diethylamino)-N-(2,6-dimethylphenyl)acetamide",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 36. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "éthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 210.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 263.0,
+                "relative_intensity": 0.4
+              },
+              {
+                "wavelength_nm": 272.0,
+                "relative_intensity": 0.28
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/lidocaine/uv.jpg",
+          "source_page": 36,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n12. Lidocaïne (C14H22N2O)\nNom IUPAC\n2-(diethylamino)-N-(2,6-dimethylphenyl)acetamide\nMasse molaire\n234.34 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : éthanol\nλ (nm), intensité relative : 210 (1.00) ; 263 (0.40) ; 272 (0.28)\nIR — simulé, KBr (base)\nν (cm-1)\nAttribution\n3250\nN-H\n2970\nC-H aliph.\n2800\nC-H (N-CH2)\n1665\nC=O amide I\n1500\namide II\n1475\nCH2/CH3\n1295\nC-N\n765\nC-H arom. 1,2,3\nPage 36\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 36. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr (base)"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/lidocaine/ir.jpg",
+          "source_page": 36,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n12. Lidocaïne (C14H22N2O)\nNom IUPAC\n2-(diethylamino)-N-(2,6-dimethylphenyl)acetamide\nMasse molaire\n234.34 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : éthanol\nλ (nm), intensité relative : 210 (1.00) ; 263 (0.40) ; 272 (0.28)\nIR — simulé, KBr (base)\nν (cm-1)\nAttribution\n3250\nN-H\n2970\nC-H aliph.\n2800\nC-H (N-CH2)\n1665\nC=O amide I\n1500\namide II\n1475\nCH2/CH3\n1295\nC-N\n765\nC-H arom. 1,2,3\nPage 36\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 37. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/lidocaine/nmr_1h.jpg",
+          "source_page": 37,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nLidocaïne — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.92\ns large\n1\nNH\n7.08\nm\n3\nH arom.\n3.22\ns\n2\nCO-CH2-N\n2.69\nq\n4\n2 N-CH2\n2.23\ns\n6\n2 Ar-CH3\n1.13\nt\n6\n2 CH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n170.2\n1\nC=O\n135.1\n2\nC-CH3\n134.0\n1\nC-N\n128.2\n2\nCH méta\n127.0\n1\nCH para\n57.5\n1\nCO-CH2\n49.0\n2\nN-CH2\n18.5\n2\nAr-CH3\n12.7\n2\nCH3\nPage 37\nMultiplets détaillés : page suivante (p. 38)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 37. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/lidocaine/nmr_13c.jpg",
+          "source_page": 37,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nLidocaïne — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.92\ns large\n1\nNH\n7.08\nm\n3\nH arom.\n3.22\ns\n2\nCO-CH2-N\n2.69\nq\n4\n2 N-CH2\n2.23\ns\n6\n2 Ar-CH3\n1.13\nt\n6\n2 CH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n170.2\n1\nC=O\n135.1\n2\nC-CH3\n134.0\n1\nC-N\n128.2\n2\nCH méta\n127.0\n1\nCH para\n57.5\n1\nCO-CH2\n49.0\n2\nN-CH2\n18.5\n2\nAr-CH3\n12.7\n2\nCH3\nPage 37\nMultiplets détaillés : page suivante (p. 38)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/lidocaine_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 36
+    },
+    {
+      "id": "propranolol",
+      "name": "Propranolol",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C16H21NO2",
+      "molar_mass_g_mol": 259.34,
+      "cas_number": null,
+      "iupac_name": "1-(naphthalen-1-yloxy)-3-(propan-2-ylamino)propan-2-ol",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 39. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 214.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 290.0,
+                "relative_intensity": 0.14
+              },
+              {
+                "wavelength_nm": 306.0,
+                "relative_intensity": 0.09
+              },
+              {
+                "wavelength_nm": 319.0,
+                "relative_intensity": 0.06
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/propranolol/uv.jpg",
+          "source_page": 39,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n13. Propranolol (C16H21NO2)\nNom IUPAC\n1-(naphthalen-1-yloxy)-3-(propan-2-ylamino)propan-2-ol\nMasse molaire\n259.34 g/mol\nStructure (centre stéréogène non défini : produit racémique)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 214 (1.00) ; 290 (0.14) ; 306 (0.09) ; 319 (0.06)\nIR — simulé, KBr (base)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3280\nO-H / N-H\n1270\nC-O éther\n3050\nC-H arom.\n1105\nC-O alcool\n2965\nC-H aliph.\n795\nnaphtalène 1-subst.\n1580\nC=C naphtalène\n771\nnaphtalène\n1400\nCH\nPage 39\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 39. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr (base)"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/propranolol/ir.jpg",
+          "source_page": 39,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n13. Propranolol (C16H21NO2)\nNom IUPAC\n1-(naphthalen-1-yloxy)-3-(propan-2-ylamino)propan-2-ol\nMasse molaire\n259.34 g/mol\nStructure (centre stéréogène non défini : produit racémique)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 214 (1.00) ; 290 (0.14) ; 306 (0.09) ; 319 (0.06)\nIR — simulé, KBr (base)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3280\nO-H / N-H\n1270\nC-O éther\n3050\nC-H arom.\n1105\nC-O alcool\n2965\nC-H aliph.\n795\nnaphtalène 1-subst.\n1580\nC=C naphtalène\n771\nnaphtalène\n1400\nCH\nPage 39\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 40. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/propranolol/nmr_1h.jpg",
+          "source_page": 40,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nPropranolol — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.25\nm\n1\nH8\n4.13\nm\n3\nO-CH2 + CH-OH\n7.80\nm\n1\nH5\n3.00\ndd\n1\nCH2-N (a)\n7.47\nm\n3\nH4,H6,H7\n2.85\nm\n2\nCH2-N (b) + CH(CH3)2\n7.36\nt\n1\nH3\n2.40\ns large\n2\nOH + NH\n6.83\nd\n1\nH2\n1.10\nd\n6\n2 CH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n154.3\n1\nC1-O\n120.5\n1\nCH\n134.5\n1\nC4a\n104.9\n1\nC2-H\n127.5\n1\nCH\n70.8\n1\nO-CH2\n126.4\n1\nCH\n68.4\n1\nCH-OH\n125.8\n1\nCH\n49.5\n1\nCH2-N\n125.5\n1\nC8a\n48.9\n1\nCH-N\n125.2\n1\nCH\n23.1\n1\nCH3\n121.8\n1\nCH\n23.0\n1\nCH3\nPage 40\nMultiplets détaillés : page suivante (p. 41)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 40. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/propranolol/nmr_13c.jpg",
+          "source_page": 40,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nPropranolol — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.25\nm\n1\nH8\n4.13\nm\n3\nO-CH2 + CH-OH\n7.80\nm\n1\nH5\n3.00\ndd\n1\nCH2-N (a)\n7.47\nm\n3\nH4,H6,H7\n2.85\nm\n2\nCH2-N (b) + CH(CH3)2\n7.36\nt\n1\nH3\n2.40\ns large\n2\nOH + NH\n6.83\nd\n1\nH2\n1.10\nd\n6\n2 CH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n154.3\n1\nC1-O\n120.5\n1\nCH\n134.5\n1\nC4a\n104.9\n1\nC2-H\n127.5\n1\nCH\n70.8\n1\nO-CH2\n126.4\n1\nCH\n68.4\n1\nCH-OH\n125.8\n1\nCH\n49.5\n1\nCH2-N\n125.5\n1\nC8a\n48.9\n1\nCH-N\n125.2\n1\nCH\n23.1\n1\nCH3\n121.8\n1\nCH\n23.0\n1\nCH3\nPage 40\nMultiplets détaillés : page suivante (p. 41)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/propranolol_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 39
+    },
+    {
+      "id": "metformine",
+      "name": "Metformine",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C4H11N5",
+      "molar_mass_g_mol": 129.16,
+      "cas_number": null,
+      "iupac_name": "N,N-dimethylimidodicarbonimidic diamide",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 42. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "eau",
+            "published_peaks": [
+              {
+                "wavelength_nm": 233.0,
+                "relative_intensity": 1.0
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/metformine/uv.jpg",
+          "source_page": 42,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n14. Metformine (C4H11N5)\nNom IUPAC\nN,N-dimethylimidodicarbonimidic diamide\nMasse molaire\n129.16 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : eau\nλ (nm), intensité relative : 233 (1.00)\nIR — simulé, KBr (chlorhydrate)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3370\nN-H asym.\n1475\nCH3\n3295\nN-H\n1418\nCH3\n3175\nN-H\n1065\nC-N\n1625\nC=N\n935\nN-H hors plan\n1570\nN-H déform.\nPage 42\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 42. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr (chlorhydrate)"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/metformine/ir.jpg",
+          "source_page": 42,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n14. Metformine (C4H11N5)\nNom IUPAC\nN,N-dimethylimidodicarbonimidic diamide\nMasse molaire\n129.16 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : eau\nλ (nm), intensité relative : 233 (1.00)\nIR — simulé, KBr (chlorhydrate)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3370\nN-H asym.\n1475\nCH3\n3295\nN-H\n1418\nCH3\n3175\nN-H\n1065\nC-N\n1625\nC=N\n935\nN-H hors plan\n1570\nN-H déform.\nPage 42\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 43. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/metformine/nmr_1h.jpg",
+          "source_page": 43,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nMetformine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.17\ns large\n2\nNH\n6.69\ns large\n4\nNH2 / NH2\n+\n2.92\ns\n6\nN(CH3)2\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n160.3\n1\nC guanidine\n158.9\n1\nC guanidine\n37.9\n2\nN(CH3)2\nNote : données du chlorhydrate (forme pharmaceutique). RMN 1H dans DMSO-d6, RMN 13C dans D2O : solvants différents, déplacements\nnon directement comparables.\nPage 43\nMultiplets détaillés : page suivante (p. 44)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 43. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/metformine/nmr_13c.jpg",
+          "source_page": 43,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nMetformine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.17\ns large\n2\nNH\n6.69\ns large\n4\nNH2 / NH2\n+\n2.92\ns\n6\nN(CH3)2\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n160.3\n1\nC guanidine\n158.9\n1\nC guanidine\n37.9\n2\nN(CH3)2\nNote : données du chlorhydrate (forme pharmaceutique). RMN 1H dans DMSO-d6, RMN 13C dans D2O : solvants différents, déplacements\nnon directement comparables.\nPage 43\nMultiplets détaillés : page suivante (p. 44)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/metformine_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 42
+    },
+    {
+      "id": "omeprazole",
+      "name": "Oméprazole",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C17H19N3O3S",
+      "molar_mass_g_mol": 345.4,
+      "cas_number": null,
+      "iupac_name": "6-methoxy-2-[(4-methoxy-3,5-dimethylpyridin-2-yl)methanesulfinyl]-1H-benzimidazole",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 45. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 205.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 276.0,
+                "relative_intensity": 0.3
+              },
+              {
+                "wavelength_nm": 302.0,
+                "relative_intensity": 0.36
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/omeprazole/uv.jpg",
+          "source_page": 45,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n15. Oméprazole (C17H19N3O3S)\nNom IUPAC\n6-methoxy-2-[(4-methoxy-3,5-dimethylpyridin-2-yl)methanesulfinyl]-1H-benzimidazole\nMasse molaire\n345.4 g/mol\nStructure (centre stéréogène non défini : produit racémique)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 205 (1.00) ; 276 (0.30) ; 302 (0.36)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3060\nN-H / C-H\n1204\nC-O éther\n2945\nC-H\n1157\nC-O\n1627\nC=C / C=N\n1016\nS=O\n1588\npyridine\n830\nC-H arom.\n1405\nCH\nPage 45\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 45. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/omeprazole/ir.jpg",
+          "source_page": 45,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n15. Oméprazole (C17H19N3O3S)\nNom IUPAC\n6-methoxy-2-[(4-methoxy-3,5-dimethylpyridin-2-yl)methanesulfinyl]-1H-benzimidazole\nMasse molaire\n345.4 g/mol\nStructure (centre stéréogène non défini : produit racémique)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 205 (1.00) ; 276 (0.30) ; 302 (0.36)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3060\nN-H / C-H\n1204\nC-O éther\n2945\nC-H\n1157\nC-O\n1627\nC=C / C=N\n1016\nS=O\n1588\npyridine\n830\nC-H arom.\n1405\nCH\nPage 45\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 46. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/omeprazole/nmr_1h.jpg",
+          "source_page": 46,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nOméprazole — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n13.40\ns large\n1\nNH\n4.72\nm\n2\nCH2-S(O)\n8.19\ns\n1\nH6 pyridine\n3.82\ns\n3\nOCH3\n7.54\nd\n1\nH4\n3.70\ns\n3\nOCH3\n7.09\nd\n1\nH7\n2.21\ns\n3\nCH3\n6.93\ndd\n1\nH5\n2.20\ns\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n164.1\n1\nC4' pyridine\n119.0\n1\nCH benzim.\n156.1\n1\nC6 benzim.\n113.0\n1\nCH benzim.\n152.1\n1\nC2 benzim.\n97.0\n1\nCH benzim.\n150.6\n1\nC2' pyridine\n60.0\n1\nCH2\n149.1\n1\nC6' pyridine\n59.7\n1\nOCH3\n137.5\n1\nC benzim.\n55.6\n1\nOCH3\n133.0\n1\nC benzim.\n12.9\n1\nCH3\n126.5\n1\nC pyridine\n11.3\n1\nCH3\n125.0\n1\nC pyridine\nNote : Tautomérie du benzimidazole : signaux aromatiques élargis.\nPage 46\nMultiplets détaillés : page suivante (p. 47)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 46. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/omeprazole/nmr_13c.jpg",
+          "source_page": 46,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nOméprazole — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n13.40\ns large\n1\nNH\n4.72\nm\n2\nCH2-S(O)\n8.19\ns\n1\nH6 pyridine\n3.82\ns\n3\nOCH3\n7.54\nd\n1\nH4\n3.70\ns\n3\nOCH3\n7.09\nd\n1\nH7\n2.21\ns\n3\nCH3\n6.93\ndd\n1\nH5\n2.20\ns\n3\nCH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n164.1\n1\nC4' pyridine\n119.0\n1\nCH benzim.\n156.1\n1\nC6 benzim.\n113.0\n1\nCH benzim.\n152.1\n1\nC2 benzim.\n97.0\n1\nCH benzim.\n150.6\n1\nC2' pyridine\n60.0\n1\nCH2\n149.1\n1\nC6' pyridine\n59.7\n1\nOCH3\n137.5\n1\nC benzim.\n55.6\n1\nOCH3\n133.0\n1\nC benzim.\n12.9\n1\nCH3\n126.5\n1\nC pyridine\n11.3\n1\nCH3\n125.0\n1\nC pyridine\nNote : Tautomérie du benzimidazole : signaux aromatiques élargis.\nPage 46\nMultiplets détaillés : page suivante (p. 47)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/omeprazole_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 45
+    },
+    {
+      "id": "fluoxetine",
+      "name": "Fluoxétine",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C17H18F3NO",
+      "molar_mass_g_mol": 309.33,
+      "cas_number": null,
+      "iupac_name": "N-methyl-3-phenyl-3-[4-(trifluoromethyl)phenoxy]propan-1-amine",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 48. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 227.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 264.0,
+                "relative_intensity": 0.09
+              },
+              {
+                "wavelength_nm": 268.0,
+                "relative_intensity": 0.09
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/fluoxetine/uv.jpg",
+          "source_page": 48,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n16. Fluoxétine (C17H18F3NO)\nNom IUPAC\nN-methyl-3-phenyl-3-[4-(trifluoromethyl)phenoxy]propan-1-amine\nMasse molaire\n309.33 g/mol\nStructure (centre stéréogène non défini : produit racémique)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 227 (1.00) ; 264 (0.09) ; 268 (0.09)\nIR — simulé, KBr (chlorhydrate)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n2960\nC-H\n1243\nC-O éther\n2750\nN-H2+\n1164\nC-F\n1617\nC=C arom.\n1110\nC-F\n1519\nC=C arom.\n838\nC-H para\n1330\nC-F3\n701\nmono-subst.\nPage 48\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 48. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr (chlorhydrate)"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/fluoxetine/ir.jpg",
+          "source_page": 48,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n16. Fluoxétine (C17H18F3NO)\nNom IUPAC\nN-methyl-3-phenyl-3-[4-(trifluoromethyl)phenoxy]propan-1-amine\nMasse molaire\n309.33 g/mol\nStructure (centre stéréogène non défini : produit racémique)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 227 (1.00) ; 264 (0.09) ; 268 (0.09)\nIR — simulé, KBr (chlorhydrate)\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n2960\nC-H\n1243\nC-O éther\n2750\nN-H2+\n1164\nC-F\n1617\nC=C arom.\n1110\nC-F\n1519\nC=C arom.\n838\nC-H para\n1330\nC-F3\n701\nmono-subst.\nPage 48\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 49. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/fluoxetine/nmr_1h.jpg",
+          "source_page": 49,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nFluoxétine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n9.70\ns large\n2\nNH2\n+\n7.42\nd\n2\nH ortho CF3\n7.32\nm\n5\nPh\n6.91\nd\n2\nH ortho O\n5.45\ndd\n1\nCH-O\n3.12\nm\n2\nCH2-N\n2.62\ns\n3\nN-CH3\n2.50\nm\n2\nCH2\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n160.0\n1\nC-O\n123.2\n1\nC-CF3 (q)\n138.9\n1\nC ipso Ph\n115.8\n2\nCH ortho O\n129.0\n2\nCH Ph\n76.9\n1\nCH-O\n128.4\n1\nCH para\n46.3\n1\nCH2-N\n126.8\n2\nCH ortho CF3 (q)\n34.6\n1\nCH2\n125.7\n2\nCH Ph\n33.0\n1\nN-CH3\n124.3\n1\nCF3 (q, J ~271 Hz)\nPage 49\nMultiplets détaillés : page suivante (p. 50)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 49. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/fluoxetine/nmr_13c.jpg",
+          "source_page": 49,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nFluoxétine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n9.70\ns large\n2\nNH2\n+\n7.42\nd\n2\nH ortho CF3\n7.32\nm\n5\nPh\n6.91\nd\n2\nH ortho O\n5.45\ndd\n1\nCH-O\n3.12\nm\n2\nCH2-N\n2.62\ns\n3\nN-CH3\n2.50\nm\n2\nCH2\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n160.0\n1\nC-O\n123.2\n1\nC-CF3 (q)\n138.9\n1\nC ipso Ph\n115.8\n2\nCH ortho O\n129.0\n2\nCH Ph\n76.9\n1\nCH-O\n128.4\n1\nCH para\n46.3\n1\nCH2-N\n126.8\n2\nCH ortho CF3 (q)\n34.6\n1\nCH2\n125.7\n2\nCH Ph\n33.0\n1\nN-CH3\n124.3\n1\nCF3 (q, J ~271 Hz)\nPage 49\nMultiplets détaillés : page suivante (p. 50)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/fluoxetine_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 48
+    },
+    {
+      "id": "diazepam",
+      "name": "Diazépam",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C16H13ClN2O",
+      "molar_mass_g_mol": 284.74,
+      "cas_number": null,
+      "iupac_name": "7-chloro-1-methyl-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-one",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 51. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 230.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 255.0,
+                "relative_intensity": 0.5
+              },
+              {
+                "wavelength_nm": 315.0,
+                "relative_intensity": 0.07
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/diazepam/uv.jpg",
+          "source_page": 51,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n17. Diazépam (C16H13ClN2O)\nNom IUPAC\n7-chloro-1-methyl-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-one\nMasse molaire\n284.74 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 230 (1.00) ; 255 (0.50) ; 315 (0.07)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3060\nC-H arom.\n1320\nC-N\n2950\nC-H\n1125\nC-N\n1685\nC=O amide\n840\nC-H arom.\n1610\nC=N\n705\nC-H Ph\n1482\nC=C\nPage 51\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 51. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/diazepam/ir.jpg",
+          "source_page": 51,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n17. Diazépam (C16H13ClN2O)\nNom IUPAC\n7-chloro-1-methyl-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-one\nMasse molaire\n284.74 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 230 (1.00) ; 255 (0.50) ; 315 (0.07)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3060\nC-H arom.\n1320\nC-N\n2950\nC-H\n1125\nC-N\n1685\nC=O amide\n840\nC-H arom.\n1610\nC=N\n705\nC-H Ph\n1482\nC=C\nPage 51\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 52. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/diazepam/nmr_1h.jpg",
+          "source_page": 52,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nDiazépam — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.61\nm\n2\nH ortho Ph\n7.50\nm\n2\nH8 + H para\n7.42\nm\n2\nH méta Ph\n7.31\nd\n1\nH9\n7.29\nd\n1\nH6\n4.84\nd\n1\nH3 (a)\n3.77\nd\n1\nH3 (b)\n3.39\ns\n3\nN-CH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n170.0\n1\nC2=O\n129.6\n2\nCH Ph\n168.9\n1\nC5=N\n129.4\n1\nC-Cl\n142.6\n1\nC9a\n129.0\n1\nCH\n138.1\n1\nC ipso\n128.3\n2\nCH Ph\n131.5\n1\nCH\n122.6\n1\nCH\n130.4\n1\nCH\n56.9\n1\nC3\n129.9\n1\nC arom.\n34.9\n1\nN-CH3\nPage 52\nMultiplets détaillés : page suivante (p. 53)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 52. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/diazepam/nmr_13c.jpg",
+          "source_page": 52,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nDiazépam — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n7.61\nm\n2\nH ortho Ph\n7.50\nm\n2\nH8 + H para\n7.42\nm\n2\nH méta Ph\n7.31\nd\n1\nH9\n7.29\nd\n1\nH6\n4.84\nd\n1\nH3 (a)\n3.77\nd\n1\nH3 (b)\n3.39\ns\n3\nN-CH3\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n170.0\n1\nC2=O\n129.6\n2\nCH Ph\n168.9\n1\nC5=N\n129.4\n1\nC-Cl\n142.6\n1\nC9a\n129.0\n1\nCH\n138.1\n1\nC ipso\n128.3\n2\nCH Ph\n131.5\n1\nCH\n122.6\n1\nCH\n130.4\n1\nCH\n56.9\n1\nC3\n129.9\n1\nC arom.\n34.9\n1\nN-CH3\nPage 52\nMultiplets détaillés : page suivante (p. 53)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/diazepam_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 51
+    },
+    {
+      "id": "loratadine",
+      "name": "Loratadine",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C22H23ClN2O2",
+      "molar_mass_g_mol": 382.9,
+      "cas_number": null,
+      "iupac_name": "ethyl 4-(13-chloro-4-azatricyclo[9.4.0.03,8]pentadeca-1(11),3(8),4,6,12,14-hexaen-2-ylidene)piperidine-1-carb oxylate",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 54. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 248.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 275.0,
+                "relative_intensity": 0.5
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/loratadine/uv.jpg",
+          "source_page": 54,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n18. Loratadine (C22H23ClN2O2)\nNom IUPAC\nethyl 4-(13-chloro-4-azatricyclo[9.4.0.03,8]pentadeca-1(11),3(8),4,6,12,14-hexaen-2-ylidene)piperidine-1-carb\noxylate\nMasse molaire\n382.9 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 248 (1.00) ; 275 (0.50)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n2980\nC-H\n1435\nCH2\n2910\nC-H\n1227\nC-O\n1701\nC=O carbamate\n1116\nC-O / C-N\n1560\nC=C / C=N\n997\nC-H\n1475\nCH2\n830\nC-H arom.\nPage 54\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 54. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/loratadine/ir.jpg",
+          "source_page": 54,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n18. Loratadine (C22H23ClN2O2)\nNom IUPAC\nethyl 4-(13-chloro-4-azatricyclo[9.4.0.03,8]pentadeca-1(11),3(8),4,6,12,14-hexaen-2-ylidene)piperidine-1-carb\noxylate\nMasse molaire\n382.9 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 248 (1.00) ; 275 (0.50)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n2980\nC-H\n1435\nCH2\n2910\nC-H\n1227\nC-O\n1701\nC=O carbamate\n1116\nC-O / C-N\n1560\nC=C / C=N\n997\nC-H\n1475\nCH2\n830\nC-H arom.\nPage 54\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 55. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/loratadine/nmr_1h.jpg",
+          "source_page": 55,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nLoratadine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.40\ndd\n1\nH pyridine alpha N\n3.37\nm\n2\nCH2 pont (a)\n7.44\ndd\n1\nH pyridine gamma\n3.13\nm\n2\nN-CH2 pip. (b)\n7.14\nm\n3\nH benzène\n2.82\nm\n2\nCH2 pont (b)\n7.09\ndd\n1\nH pyridine bêta\n2.35\nm\n4\n2 CH2 pip.\n4.14\nq\n2\nO-CH2\n1.26\nt\n3\nCH3\n3.80\nm\n2\nN-CH2 pip. (a)\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n157.1\n1\nC arom.-N\n129.0\n1\nCH\n155.4\n1\nC=O\n126.2\n1\nCH\n146.6\n1\nCH-N\n122.2\n1\nCH\n139.5\n1\nC\n61.3\n1\nO-CH2\n137.6\n1\nCH\n44.8\n1\nN-CH2\n137.5\n1\nC\n44.7\n1\nN-CH2\n136.7\n1\nC\n31.8\n1\nCH2\n134.7\n1\nC\n31.6\n1\nCH2\n133.4\n1\nC\n30.7\n1\nCH2\n132.9\n1\nC-Cl\n30.5\n1\nCH2\n130.5\n1\nCH\n14.7\n1\nCH3\nPage 55\nMultiplets détaillés : page suivante (p. 56)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 55. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/loratadine/nmr_13c.jpg",
+          "source_page": 55,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nLoratadine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.40\ndd\n1\nH pyridine alpha N\n3.37\nm\n2\nCH2 pont (a)\n7.44\ndd\n1\nH pyridine gamma\n3.13\nm\n2\nN-CH2 pip. (b)\n7.14\nm\n3\nH benzène\n2.82\nm\n2\nCH2 pont (b)\n7.09\ndd\n1\nH pyridine bêta\n2.35\nm\n4\n2 CH2 pip.\n4.14\nq\n2\nO-CH2\n1.26\nt\n3\nCH3\n3.80\nm\n2\nN-CH2 pip. (a)\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n157.1\n1\nC arom.-N\n129.0\n1\nCH\n155.4\n1\nC=O\n126.2\n1\nCH\n146.6\n1\nCH-N\n122.2\n1\nCH\n139.5\n1\nC\n61.3\n1\nO-CH2\n137.6\n1\nCH\n44.8\n1\nN-CH2\n137.5\n1\nC\n44.7\n1\nN-CH2\n136.7\n1\nC\n31.8\n1\nCH2\n134.7\n1\nC\n31.6\n1\nCH2\n133.4\n1\nC\n30.7\n1\nCH2\n132.9\n1\nC-Cl\n30.5\n1\nCH2\n130.5\n1\nCH\n14.7\n1\nCH3\nPage 55\nMultiplets détaillés : page suivante (p. 56)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/loratadine_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 54
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "name": "Hydrochlorothiazide",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C7H8ClN3O4S2",
+      "molar_mass_g_mol": 297.7,
+      "cas_number": null,
+      "iupac_name": "6-chloro-1,1-dioxo-3,4-dihydro-2H-1,2,4-benzothiadiazine-7-sulfonamide",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 57. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "méthanol",
+            "published_peaks": [
+              {
+                "wavelength_nm": 226.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 271.0,
+                "relative_intensity": 0.55
+              },
+              {
+                "wavelength_nm": 317.0,
+                "relative_intensity": 0.09
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/hydrochlorothiazide/uv.jpg",
+          "source_page": 57,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n19. Hydrochlorothiazide (C7H8ClN3O4S2)\nNom IUPAC\n6-chloro-1,1-dioxo-3,4-dihydro-2H-1,2,4-benzothiadiazine-7-sulfonamide\nMasse molaire\n297.7 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 226 (1.00) ; 271 (0.55) ; 317 (0.09)\nIR — simulé, KBr\nν (cm-1)\nAttribution\n3360\nN-H asym.\n3265\nN-H\n3170\nN-H\n1602\nC=C arom.\n1520\nN-H\n1320\nSO2 asym.\n1165\nSO2 sym.\n1060\nC-N\nPage 57\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 57. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/hydrochlorothiazide/ir.jpg",
+          "source_page": 57,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n19. Hydrochlorothiazide (C7H8ClN3O4S2)\nNom IUPAC\n6-chloro-1,1-dioxo-3,4-dihydro-2H-1,2,4-benzothiadiazine-7-sulfonamide\nMasse molaire\n297.7 g/mol\nStructure (aucun centre stéréogène défini)\nUV — simulé, solvant : méthanol\nλ (nm), intensité relative : 226 (1.00) ; 271 (0.55) ; 317 (0.09)\nIR — simulé, KBr\nν (cm-1)\nAttribution\n3360\nN-H asym.\n3265\nN-H\n3170\nN-H\n1602\nC=C arom.\n1520\nN-H\n1320\nSO2 asym.\n1165\nSO2 sym.\n1060\nC-N\nPage 57\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 58. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/hydrochlorothiazide/nmr_1h.jpg",
+          "source_page": 58,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nHydrochlorothiazide — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.01\ns large\n1\nN4-H\n7.99\ns\n1\nH8\n7.61\ns large\n1\nN2-H\n7.48\ns large\n2\nSO2NH2\n7.01\ns\n1\nH5\n4.75\ns large\n2\nCH2 (C3)\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n146.9\n1\nC4a\n134.8\n1\nC arom.\n134.0\n1\nC-Cl\n125.0\n1\nCH (C8)\n120.6\n1\nC8a\n117.8\n1\nCH (C5)\n55.0\n1\nC3\nPage 58\nMultiplets détaillés : page suivante (p. 59)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 58. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/hydrochlorothiazide/nmr_13c.jpg",
+          "source_page": 58,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nHydrochlorothiazide — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n8.01\ns large\n1\nN4-H\n7.99\ns\n1\nH8\n7.61\ns large\n1\nN2-H\n7.48\ns large\n2\nSO2NH2\n7.01\ns\n1\nH5\n4.75\ns large\n2\nCH2 (C3)\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\n146.9\n1\nC4a\n134.8\n1\nC arom.\n134.0\n1\nC-Cl\n125.0\n1\nCH (C8)\n120.6\n1\nC8a\n117.8\n1\nCH (C5)\n55.0\n1\nC3\nPage 58\nMultiplets détaillés : page suivante (p. 59)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/hydrochlorothiazide_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 57
+    },
+    {
+      "id": "simvastatine",
+      "name": "Simvastatine",
+      "synonyms": [],
+      "category": "Molécule pharmaceutique (PDF)",
+      "formula": "C25H38O5",
+      "molar_mass_g_mol": 418.6,
+      "cas_number": null,
+      "iupac_name": "[(1S,3R,7S,8S,8aR)-8-[2-[(2R,4R)-4-hydroxy-6-oxooxan-2-yl]ethyl]-3,7-dimethyl-1,2,3,7,8,8a-hexahydronaphth alen-1-yl] 2,2-dimethylbutanoate",
+      "description": "Fiche constituée exclusivement à partir des informations du PDF source. Les spectres sont simulés et leurs valeurs doivent être vérifiées, comme indiqué dans le document.",
+      "spectra": {
+        "uv_vis": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 60. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "solvent": "acétonitrile",
+            "published_peaks": [
+              {
+                "wavelength_nm": 231.0,
+                "relative_intensity": 0.85
+              },
+              {
+                "wavelength_nm": 238.0,
+                "relative_intensity": 1.0
+              },
+              {
+                "wavelength_nm": 247.0,
+                "relative_intensity": 0.67
+              }
+            ]
+          },
+          "x_unit": "Longueur d’onde (nm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/simvastatine/uv.jpg",
+          "source_page": 60,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n20. Simvastatine (C25H38O5)\nNom IUPAC\n[(1S,3R,7S,8S,8aR)-8-[2-[(2R,4R)-4-hydroxy-6-oxooxan-2-yl]ethyl]-3,7-dimethyl-1,2,3,7,8,8a-hexahydronaphth\nalen-1-yl] 2,2-dimethylbutanoate\nMasse molaire\n418.6 g/mol\nStructure (stéréochimie indiquée par les liaisons en coin et les descripteurs R/S ; voir le nom\nIUPAC)\nUV — simulé, solvant : acétonitrile\nλ (nm), intensité relative : 231 (0.85) ; 238 (1.00) ; 247 (0.67)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3550\nO-H\n1462\nCH2/CH3\n2960\nC-H aliph.\n1389\nCH3\n2870\nC-H\n1267\nC-O\n1725\nC=O ester\n1164\nC-O ester\n1698\nC=O lactone\n1070\nC-O\nPage 60\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "ir": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 60. Spectres simulés selon les avertissements du document.",
+          "conditions": {
+            "conditions": "KBr"
+          },
+          "x_unit": "Nombre d’onde (cm⁻¹)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/simvastatine/ir.jpg",
+          "source_page": 60,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\n20. Simvastatine (C25H38O5)\nNom IUPAC\n[(1S,3R,7S,8S,8aR)-8-[2-[(2R,4R)-4-hydroxy-6-oxooxan-2-yl]ethyl]-3,7-dimethyl-1,2,3,7,8,8a-hexahydronaphth\nalen-1-yl] 2,2-dimethylbutanoate\nMasse molaire\n418.6 g/mol\nStructure (stéréochimie indiquée par les liaisons en coin et les descripteurs R/S ; voir le nom\nIUPAC)\nUV — simulé, solvant : acétonitrile\nλ (nm), intensité relative : 231 (0.85) ; 238 (1.00) ; 247 (0.67)\nIR — simulé, KBr\nν (cm-1)\nAttribution\nν (cm-1)\nAttribution\n3550\nO-H\n1462\nCH2/CH3\n2960\nC-H aliph.\n1389\nCH3\n2870\nC-H\n1267\nC-O\n1725\nC=O ester\n1164\nC-O ester\n1698\nC=O lactone\n1070\nC-O\nPage 60\n",
+          "image_note": "Graphique individuel recadré depuis la page source du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 61. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/simvastatine/nmr_1h.jpg",
+          "source_page": 61,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nSimvastatine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n5.99\nd\n1\nH5 (=CH)\n2.27\ndd\n1\nCH\n5.78\ndd\n1\nH6 (=CH)\n1.95\nm\n2\nCH2\n5.50\nm\n1\nH4 (=CH)\n1.68\nm\n4\nH aliph.\n5.36\nm\n1\nH1 (CH-O ester)\n1.57\nm\n2\nCH2 ethyle\n4.60\nm\n1\nCH-O lactone\n1.45\nm\n2\nH aliph. + OH\n4.37\nm\n1\nCH-OH\n1.25\nm\n2\nH aliph. (CH et CH2 cycliques)\n2.72\ndd\n1\nCH2-C=O (a)\n1.12\ns\n6\nC(CH3)2\n2.62\nm\n1\nCH2-C=O (b)\n1.08\nd\n3\nCH3\n2.43\nm\n1\nCH\n0.88\nd\n3\nCH3\n2.36\nm\n1\nCH\n0.83\nt\n3\nCH3-CH2\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n178.3\n1\nC=O ester\n36.1\n1\nCH2\n170.6\n1\nC=O lactone\n33.1\n1\nCH2 ester\n133.1\n1\nC4a (C=)\n33.0\n1\nCH2\n131.5\n1\nCH=\n32.9\n1\nCH2\n129.7\n1\nCH=\n30.7\n1\nCH\n128.4\n1\nCH=\n27.3\n1\nCH\n76.6\n1\nCH-O lactone (C2')\n24.9\n1\nCH3\n68.1\n1\nCH-O ester (C1)\n24.8\n1\nCH3\n62.7\n1\nCH-OH (C4')\n24.3\n1\nCH2\n43.1\n1\nC quat.\n23.1\n1\nCH3\n38.6\n1\nCH2\n13.9\n1\nCH3\n37.4\n1\nCH\n9.4\n1\nCH3\n36.7\n1\nCH2\nPage 61\nMultiplets détaillés : page suivante (p. 62)\n",
+          "image_note": "Graphique RMN individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "source_name": "PharmaSpectra_base_v6_verifie.pdf",
+          "citation": "Figure/tableau reproduit depuis le PDF source, page 61. Spectres simulés selon les avertissements du document.",
+          "conditions": {},
+          "x_unit": "Déplacement chimique (ppm)",
+          "y_unit": "Figure du PDF source",
+          "data_file": null,
+          "points": [],
+          "peaks": [],
+          "spectrum_image_local": "assets/pdf-reference/spectra/simvastatine/nmr_13c.jpg",
+          "source_page": 61,
+          "published_data_text": "PharmaSpectra — spectres simulés, valeurs à vérifier\nSimvastatine — RMN\nRMN 1H — simulée\nδ (ppm)\nMultiplicité\nNb H\nAttribution\nδ (ppm)\nMultiplicité\nNb H\nAttribution\n5.99\nd\n1\nH5 (=CH)\n2.27\ndd\n1\nCH\n5.78\ndd\n1\nH6 (=CH)\n1.95\nm\n2\nCH2\n5.50\nm\n1\nH4 (=CH)\n1.68\nm\n4\nH aliph.\n5.36\nm\n1\nH1 (CH-O ester)\n1.57\nm\n2\nCH2 ethyle\n4.60\nm\n1\nCH-O lactone\n1.45\nm\n2\nH aliph. + OH\n4.37\nm\n1\nCH-OH\n1.25\nm\n2\nH aliph. (CH et CH2 cycliques)\n2.72\ndd\n1\nCH2-C=O (a)\n1.12\ns\n6\nC(CH3)2\n2.62\nm\n1\nCH2-C=O (b)\n1.08\nd\n3\nCH3\n2.43\nm\n1\nCH\n0.88\nd\n3\nCH3\n2.36\nm\n1\nCH\n0.83\nt\n3\nCH3-CH2\nRMN 13C — simulée\nδ (ppm)\nNb C\nAttribution\nδ (ppm)\nNb C\nAttribution\n178.3\n1\nC=O ester\n36.1\n1\nCH2\n170.6\n1\nC=O lactone\n33.1\n1\nCH2 ester\n133.1\n1\nC4a (C=)\n33.0\n1\nCH2\n131.5\n1\nCH=\n32.9\n1\nCH2\n129.7\n1\nCH=\n30.7\n1\nCH\n128.4\n1\nCH=\n27.3\n1\nCH\n76.6\n1\nCH-O lactone (C2')\n24.9\n1\nCH3\n68.1\n1\nCH-O ester (C1)\n24.8\n1\nCH3\n62.7\n1\nCH-OH (C4')\n24.3\n1\nCH2\n43.1\n1\nC quat.\n23.1\n1\nCH3\n38.6\n1\nCH2\n13.9\n1\nCH3\n37.4\n1\nCH\n9.4\n1\nCH3\n36.7\n1\nCH2\nPage 61\nMultiplets détaillés : page suivante (p. 62)\n",
+          "image_note": "Graphique RMN ¹³C individuel recadré depuis la page RMN du PDF fourni; aucune donnée numérique n’a été ajoutée."
+        }
+      },
+      "structure_image_data": "",
+      "structure_image_local": "assets/pdf-reference/structures/simvastatine_structure.jpg",
+      "data_origin": "PharmaSpectra_base_v6_verifie.pdf",
+      "source_pdf_page": 60
+    }
+  ]
+}

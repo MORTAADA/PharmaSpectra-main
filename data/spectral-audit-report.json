@@ -1,0 +1,1138 @@
+{
+  "report_version": "1.0",
+  "generated_at": "2026-12-29T21:50:30.840Z",
+  "dataset_version": "3.0.4-structures-individually-cropped-2026-12-29",
+  "scientific_validation": "NOT_CERTIFIED_BY_AUTOMATED_AUDIT",
+  "molecule_count": 20,
+  "totals": {
+    "expected": 80,
+    "numericCurves": 0,
+    "peakLists": 0,
+    "referenceImages": 79,
+    "sourceLinked": 79,
+    "missingSource": 0,
+    "missingAllData": 0
+  },
+  "errors": [],
+  "warnings": [
+    "Paracétamol [paracetamol]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Paracétamol [paracetamol]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Paracétamol [paracetamol]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Aspirine [aspirine]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Aspirine [aspirine]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Aspirine [aspirine]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Aspirine [aspirine]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Ibuprofène [ibuprofene]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Ibuprofène [ibuprofene]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Ibuprofène [ibuprofene]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Ibuprofène [ibuprofene]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Naproxène [naproxene]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Naproxène [naproxene]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Naproxène [naproxene]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Naproxène [naproxene]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Diclofénac [diclofenac]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Diclofénac [diclofenac]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Diclofénac [diclofenac]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Diclofénac [diclofenac]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Kétoprofène [ketoprofen]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Kétoprofène [ketoprofen]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Kétoprofène [ketoprofen]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Kétoprofène [ketoprofen]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Amoxicilline [amoxicilline]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Amoxicilline [amoxicilline]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Amoxicilline [amoxicilline]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Amoxicilline [amoxicilline]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Ampicilline [ampicilline]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Ampicilline [ampicilline]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Ampicilline [ampicilline]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Ampicilline [ampicilline]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Ciprofloxacine [ciprofloxacine]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Ciprofloxacine [ciprofloxacine]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Ciprofloxacine [ciprofloxacine]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Ciprofloxacine [ciprofloxacine]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Métronidazole [metronidazole]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Métronidazole [metronidazole]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Métronidazole [metronidazole]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Métronidazole [metronidazole]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Caféine [cafeine]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Caféine [cafeine]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Caféine [cafeine]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Caféine [cafeine]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Lidocaïne [lidocaine]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Lidocaïne [lidocaine]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Lidocaïne [lidocaine]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Lidocaïne [lidocaine]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Propranolol [propranolol]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Propranolol [propranolol]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Propranolol [propranolol]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Propranolol [propranolol]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Metformine [metformine]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Metformine [metformine]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Metformine [metformine]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Metformine [metformine]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Oméprazole [omeprazole]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Oméprazole [omeprazole]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Oméprazole [omeprazole]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Oméprazole [omeprazole]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Fluoxétine [fluoxetine]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Fluoxétine [fluoxetine]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Fluoxétine [fluoxetine]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Fluoxétine [fluoxetine]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Diazépam [diazepam]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Diazépam [diazepam]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Diazépam [diazepam]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Diazépam [diazepam]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Loratadine [loratadine]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Loratadine [loratadine]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Loratadine [loratadine]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Loratadine [loratadine]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Hydrochlorothiazide [hydrochlorothiazide]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Hydrochlorothiazide [hydrochlorothiazide]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Hydrochlorothiazide [hydrochlorothiazide]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Hydrochlorothiazide [hydrochlorothiazide]/uv_vis: image de référence seulement; aucune courbe numérique locale.",
+    "Simvastatine [simvastatine]/ir: image de référence seulement; aucune courbe numérique locale.",
+    "Simvastatine [simvastatine]/nmr_1h: image de référence seulement; aucune courbe numérique locale.",
+    "Simvastatine [simvastatine]/nmr_13c: image de référence seulement; aucune courbe numérique locale.",
+    "Simvastatine [simvastatine]/uv_vis: image de référence seulement; aucune courbe numérique locale."
+  ],
+  "molecules": [
+    {
+      "id": "paracetamol",
+      "name": "Paracétamol",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 2,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 3,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "not_provided_in_source_pdf",
+          "points": 0,
+          "peaks": 0,
+          "image": false,
+          "source": false
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 2,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 3,
+        "missing": 0
+      }
+    },
+    {
+      "id": "aspirine",
+      "name": "Aspirine",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 4,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 5,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 5,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 4,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "ibuprofene",
+      "name": "Ibuprofène",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 7,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 7,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 8,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 6,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "naproxene",
+      "name": "Naproxène",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 12,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 13,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 13,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 12,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "diclofenac",
+      "name": "Diclofénac",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 15,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 16,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 16,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 15,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "ketoprofen",
+      "name": "Kétoprofène",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 18,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 19,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 19,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 18,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "amoxicilline",
+      "name": "Amoxicilline",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 21,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 22,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 22,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 21,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "ampicilline",
+      "name": "Ampicilline",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 24,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 25,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 25,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 24,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "ciprofloxacine",
+      "name": "Ciprofloxacine",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 27,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 28,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 28,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 27,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "metronidazole",
+      "name": "Métronidazole",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 30,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 31,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 31,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 30,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "cafeine",
+      "name": "Caféine",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 33,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 34,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 34,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 33,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "lidocaine",
+      "name": "Lidocaïne",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 36,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 37,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 37,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 36,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "propranolol",
+      "name": "Propranolol",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 39,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 40,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 40,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 39,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "metformine",
+      "name": "Metformine",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 42,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 43,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 43,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 42,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "omeprazole",
+      "name": "Oméprazole",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 45,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 46,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 46,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 45,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "fluoxetine",
+      "name": "Fluoxétine",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 48,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 49,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 49,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 48,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "diazepam",
+      "name": "Diazépam",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 51,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 52,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 52,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 51,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "loratadine",
+      "name": "Loratadine",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 54,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 55,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 55,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 54,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "hydrochlorothiazide",
+      "name": "Hydrochlorothiazide",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 57,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 58,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 58,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 57,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    },
+    {
+      "id": "simvastatine",
+      "name": "Simvastatine",
+      "spectra": {
+        "ir": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 60,
+          "data_file": null
+        },
+        "nmr_1h": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 61,
+          "data_file": null
+        },
+        "nmr_13c": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 61,
+          "data_file": null
+        },
+        "uv_vis": {
+          "status": "local_reference_image",
+          "points": 0,
+          "peaks": 0,
+          "image": true,
+          "source": true,
+          "source_url": null,
+          "source_page": 60,
+          "data_file": null
+        }
+      },
+      "summary": {
+        "completeNumericCurves": 0,
+        "peakLists": 0,
+        "images": 4,
+        "missing": 0
+      }
+    }
+  ],
+  "policy": "A source link, an image, a peak list, and a complete numeric spectrum are different evidence types. Automated checks do not validate scientific authenticity."
+}
